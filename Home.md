@@ -18,6 +18,13 @@ any edge in the chain.
 
 ### M2 — Application Core & Chat
 
-The first task is to set up a reproducible Java build. This milestone
-also covers the initial application structure, TCP chat, a basic
-JavaFX window and a JSON protocol proposal.
+Set up the Java 22 build with Maven Wrapper and JUnit ([#5](https://github.com/hakanmtn/roborally-java/issues/5)).
+
+Connected the JavaFX chat client to the TCP server ([#7](https://github.com/hakanmtn/roborally-java/issues/7)).
+I tested chat with two windows: each message appeared once in both, and after
+I closed one window, the other could still send and receive messages.
+See the [chat design decision](https://github.com/hakanmtn/roborally-java/blob/main/docs/architecture-decisions.md).
+
+Documented the connection, lobby, setup and gameplay flows in the
+[JSON protocol proposal](https://github.com/hakanmtn/roborally-java/blob/main/docs/json-protocol.md),
+based on course protocol version 0.1 ([#8](https://github.com/hakanmtn/roborally-java/issues/8)).
